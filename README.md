@@ -12,22 +12,26 @@ Beautiful music scheduling application built with Electron.
 > 🚧 **GitHub release coming soon!** Links will work after uploading to GitHub Releases.
 
 ### For Windows
-📥 **[Download Song Scheduler Setup 1.0.0.exe](https://github.com/alexfatkhi/song-scheduler/releases/latest)** *(Coming soon)*
+
+📥 **[Download Song Scheduler Setup 1.0.0.exe](https://drive.google.com/uc?export=download&id=1S4sA49Hqwy_bvu6ncsQR5_chGGj47XKJ)** _(Coming soon)_
 
 ### For macOS
-📥 **[Download Song Scheduler-1.0.0.dmg](https://github.com/alexfatkhi/song-scheduler/releases/latest)** *(Intel Mac - Coming soon)*
 
-📥 **[Download Song Scheduler-1.0.0-arm64.dmg](https://github.com/alexfatkhi/song-scheduler/releases/latest)** *(Apple Silicon - Coming soon)*
+📥 **[Download Song Scheduler-1.0.0.dmg](https://drive.google.com/uc?export=download&id=115uzM-rJRJRwMaJNnZu9pH2ylMnTtWzP)** _(Intel Mac - Coming soon)_
+
+📥 **[Download Song Scheduler-1.0.0-arm64.dmg](https://drive.google.com/uc?export=download&id=1SkMRba8p81HWEayBv6iFK-EodRHhFlMM)** _(Apple Silicon - Coming soon)_
 
 ## 🚀 Installation
 
 ### Windows
+
 1. Download the `.exe` file
 2. Double-click to run installer
 3. Follow installation wizard
 4. Launch from Start Menu
 
 ### macOS
+
 1. Download the `.dmg` file for your Mac type
 2. Open the downloaded `.dmg` file
 3. Drag "Song Scheduler" to Applications folder
@@ -62,10 +66,12 @@ npm run build-win
 ## 📋 System Requirements
 
 **Windows:**
+
 - Windows 10 or later
 - 64-bit processor
 
 **macOS:**
+
 - macOS 10.14 or later
 - Intel or Apple Silicon processor
 
