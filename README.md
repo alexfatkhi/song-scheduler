@@ -13,7 +13,7 @@ Beautiful music scheduling application built with Electron.
 
 ### For Windows
 
-📥 **[Download Song Scheduler Setup 1.0.0.exe](https://drive.google.com/uc?export=download&id=1S4sA49Hqwy_bvu6ncsQR5_chGGj47XKJ)**
+📥 **[Download Song Scheduler Setup 1.0.0.exe](https://drive.google.com/uc?export=download&id=14Pa6ZgjAxhfTKY6-up6t_zeWeszvcGru)**
 
 ### For macOS
 
