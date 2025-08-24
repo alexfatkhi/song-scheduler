@@ -13,13 +13,13 @@ Beautiful music scheduling application built with Electron.
 
 ### For Windows
 
-📥 **[Download Song Scheduler Setup 1.0.0.exe](https://drive.google.com/uc?export=download&id=1S4sA49Hqwy_bvu6ncsQR5_chGGj47XKJ)** _(Coming soon)_
+📥 **[Download Song Scheduler Setup 1.0.0.exe](https://drive.google.com/uc?export=download&id=1S4sA49Hqwy_bvu6ncsQR5_chGGj47XKJ)**
 
 ### For macOS
 
-📥 **[Download Song Scheduler-1.0.0.dmg](https://drive.google.com/uc?export=download&id=115uzM-rJRJRwMaJNnZu9pH2ylMnTtWzP)** _(Intel Mac - Coming soon)_
+📥 **[Download Song Scheduler-1.0.0.dmg](https://drive.google.com/uc?export=download&id=115uzM-rJRJRwMaJNnZu9pH2ylMnTtWzP)**
 
-📥 **[Download Song Scheduler-1.0.0-arm64.dmg](https://drive.google.com/uc?export=download&id=1SkMRba8p81HWEayBv6iFK-EodRHhFlMM)** _(Apple Silicon - Coming soon)_
+📥 **[Download Song Scheduler-1.0.0-arm64.dmg](https://drive.google.com/uc?export=download&id=1SkMRba8p81HWEayBv6iFK-EodRHhFlMM)**
 
 ## 🚀 Installation
 
@@ -74,10 +74,6 @@ npm run build-win
 
 - macOS 10.14 or later
 - Intel or Apple Silicon processor
-
-## 📄 License
-
-MIT License
 
 ---
 
