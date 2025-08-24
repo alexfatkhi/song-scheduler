@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Song Scheduler</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app-container">
+      <!-- Header -->
+      <header class="app-header">
+        <div class="header-content">
+          <div class="logo">
+            <i class="fas fa-music"></i>
+            <h1>Song Scheduler</h1>
+          </div>
+          <div class="header-actions">
+            <button class="btn btn-primary" id="add-schedule-btn">
+              <i class="fas fa-plus"></i>
+              New Schedule
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+          <nav class="nav-menu">
+            <a href="#" class="nav-item active" data-view="schedules">
+              <i class="fas fa-calendar-alt"></i>
+              <span>Schedules</span>
+            </a>
+            <a href="#" class="nav-item" data-view="music-library">
+              <i class="fas fa-music"></i>
+              <span>Song Library</span>
+            </a>
+            <a href="#" class="nav-item" data-view="settings">
+              <i class="fas fa-cog"></i>
+              <span>Settings</span>
+            </a>
+          </nav>
+        </aside>
+
+        <!-- Content Area -->
+        <section class="content-area">
+          <!-- Schedules View -->
+          <div id="schedules-view" class="view active">
+            <div class="view-header">
+              <div class="view-title-section">
+                <h2>Your Schedules</h2>
+                <p>Manage your song schedules</p>
+              </div>
+              <div class="view-controls">
+                <label for="sort-select" class="sort-label">Sort by :</label>
+                <select id="sort-select" class="sort-dropdown">
+                  <option value="soon">Soonest First</option>
+                  <option value="recent">Recently Added</option>
+                  <option value="alphabetical">Alphabetical</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="schedules-list" class="schedules-grid">
+              <!-- Schedule cards will be inserted here -->
+            </div>
+
+            <!-- Empty state -->
+            <div id="empty-state" class="empty-state">
+              <i class="fas fa-calendar-plus"></i>
+              <h3>No schedules yet</h3>
+              <p>Create your first song schedule to get started</p>
+              <div id="create-first-schedule">
+                <i></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Music Library View -->
+          <div id="music-library-view" class="view">
+            <div class="view-header">
+              <h2>Song Library</h2>
+              <p>Your song collection</p>
+            </div>
+
+            <div class="music-library-content">
+              <button class="btn btn-secondary" id="add-music-btn">
+                <i class="fas fa-plus"></i>
+                Add Song
+              </button>
+
+              <div id="music-list" class="music-list">
+                <!-- Music items will be inserted here -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Settings View -->
+          <div id="settings-view" class="view">
+            <div class="view-header">
+              <h2>Settings</h2>
+              <p>Configure your app preferences</p>
+            </div>
+
+            <div class="settings-content">
+              <div class="setting-group">
+                <h3>Notifications</h3>
+                <label class="switch">
+                  <input type="checkbox" id="notifications-enabled" checked />
+                  <span class="slider"></span>
+                </label>
+                <p>Show notifications when music is scheduled to play</p>
+              </div>
+
+              <div class="setting-group">
+                <h3>Default Volume</h3>
+                <input
+                  type="range"
+                  id="default-volume"
+                  min="0"
+                  max="100"
+                  value="75"
+                  class="volume-slider"
+                />
+                <p>Set the default volume for scheduled music</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Schedule Modal -->
+    <div id="schedule-modal" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 id="modal-title">Create New Schedule</h2>
+          <button class="close-btn" id="close-modal">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+
+        <form id="schedule-form" class="modal-body">
+          <div class="form-group">
+            <label for="schedule-name">Schedule Name</label>
+            <input
+              type="text"
+              id="schedule-name"
+              required
+              placeholder="e.g., Morning Motivation"
+            />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="schedule-date">Date</label>
+              <input type="date" id="schedule-date" required />
+            </div>
+
+            <div class="form-group">
+              <label for="schedule-time">Time</label>
+              <input type="time" id="schedule-time" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="music-file">Song File</label>
+            <div class="file-input-group">
+              <input
+                type="text"
+                id="music-file-path"
+                placeholder="Select a song file..."
+                readonly
+              />
+              <button type="button" id="browse-music" class="btn btn-secondary">
+                <i class="fas fa-folder"></i>
+                Browse
+              </button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Repeat</label>
+            <div class="repeat-options">
+              <label class="radio-option">
+                <input type="radio" name="repeat" value="none" checked />
+                <span>No repeat</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="repeat" value="weekly" />
+                <span>Every week</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="repeat" value="biweekly" />
+                <span>Every 2 weeks</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="repeat" value="triweekly" />
+                <span>Every 3 weeks</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="repeat" value="monthly" />
+                <span>Every 4 weeks</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="repeat" value="monthly-date" />
+                <span>Every month (same date)</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="repeat" value="yearly" />
+                <span>Every year</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              id="cancel-schedule"
+            >
+              Cancel
+            </button>
+            <button type="submit" class="btn btn-primary">
+              <i class="fas fa-save"></i>
+              Save Schedule
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Music Player -->
+    <div id="music-player" class="music-player">
+      <div class="player-info">
+        <i class="fas fa-music"></i>
+        <span id="current-track">No song playing</span>
+      </div>
+      <div class="player-controls">
+        <button id="stop-btn" class="player-btn">
+          <i class="fas fa-stop"></i>
+        </button>
+      </div>
+    </div>
+
+    <script src="renderer.js"></script>
+  </body>
+</html>
