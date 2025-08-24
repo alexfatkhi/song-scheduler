@@ -9,13 +9,15 @@ Beautiful music scheduling application built with Electron.
 
 **Latest Release: v1.0.0**
 
+> 🚧 **GitHub release coming soon!** Links will work after uploading to GitHub Releases.
+
 ### For Windows
-📥 **[Download Song Scheduler Setup 1.0.0.exe](https://github.com/alexfatkhi/song-scheduler/releases/download/v1.0.0/Song%20Scheduler%20Setup%201.0.0.exe)**
+📥 **[Download Song Scheduler Setup 1.0.0.exe](https://github.com/alexfatkhi/song-scheduler/releases/latest)** *(Coming soon)*
 
 ### For macOS
-📥 **[Download Song Scheduler-1.0.0.dmg](https://github.com/alexfatkhi/song-scheduler/releases/download/v1.0.0/Song%20Scheduler-1.0.0.dmg)** (Intel Mac)
+📥 **[Download Song Scheduler-1.0.0.dmg](https://github.com/alexfatkhi/song-scheduler/releases/latest)** *(Intel Mac - Coming soon)*
 
-📥 **[Download Song Scheduler-1.0.0-arm64.dmg](https://github.com/alexfatkhi/song-scheduler/releases/download/v1.0.0/Song%20Scheduler-1.0.0-arm64.dmg)** (Apple Silicon)
+📥 **[Download Song Scheduler-1.0.0-arm64.dmg](https://github.com/alexfatkhi/song-scheduler/releases/latest)** *(Apple Silicon - Coming soon)*
 
 ## 🚀 Installation
 
