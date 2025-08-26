@@ -5,6 +5,12 @@ Beautiful music scheduling application built with Electron.
 ![Song Scheduler](https://img.shields.io/badge/version-1.0.0-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-lightgrey)
 
+---
+
+> 📱 **For Windows Users:** This GitHub project is primarily for Mac development. **Windows users can directly download the app below** without needing to clone or build the project.
+
+> 🍎 **For Mac Users:** You can either download the app below or clone this repository to build from source.
+
 ## ⬇️ Download
 
 **Latest Release: v1.0.0**
